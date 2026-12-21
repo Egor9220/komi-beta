@@ -1,3 +1,5 @@
+<img src="./komi-logo.png" alt="Komi’s app logo" width="136">
+
 # Komi Beta
 
 Komi is a Windows desktop companion with a 3D avatar, chat and optional tools for working in other apps. This early beta is open to testers. If something breaks, behaves unexpectedly or is hard to set up, please tell us what happened.
